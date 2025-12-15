@@ -16,6 +16,8 @@ colorama==0.4.6
     #   uvicorn
 fastapi==0.124.4
     # via vadivelu-textiles-company (pyproject.toml)
+
+python-multipart==0.0.9
 h11==0.16.0
     # via uvicorn
 httptools==0.7.1
